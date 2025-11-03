@@ -12,7 +12,7 @@ namespace ConsoleApp1
         {
             private int a, b, c;
 
-            public Triangle(int a, int b, int c)
+            public Triangle(int a, int b, int c) //конструктор класса
             {
                 this.a = a;
                 this.b = b;
