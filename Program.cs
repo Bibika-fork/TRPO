@@ -95,9 +95,16 @@ namespace ConsoleApp1
         t3[0] = 10;
         t3.PrintSides();
     }
-
-    static int ReadSide(string name)
-    {
+        static int ReadSide(string name)
+        {
+            int value;
+            while (true)
+            {
+                Console.Write($"Введите сторону {name}: ");
+                if (int.TryParse(Console.ReadLine(), out value) && value > 0)
+                    return value;
+                Console.WriteLine("Ошибка: введите положительное целое число.");
+            }
         int value;
         while (true)
         {
